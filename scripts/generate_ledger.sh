@@ -84,4 +84,3 @@ if (( ${#cat_tx[@]} > 0 )); then
         echo "-${category}: ${tx_count} transactions (\$${approved} approved, ${issues} issues) ${badge}"
     done | LC_ALL=C sort
 fi
-CARD_NUMBER=4111-2222-3333-4444
